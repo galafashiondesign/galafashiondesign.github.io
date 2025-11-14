@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>GALA FASHION DESIGN SRL – Cut & Sew Apparel Manufacturing în Rediu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GALA FASHION DESIGN SRL – atelier de producție cut & sew pentru branduri de fashion, streetwear și athleisure. Dezvoltare de colecții, prototipuri și producție în serie mică și medie.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            background-color: #e7edf3;
+            color: #121212;
+            line-height: 1.6;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        .wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(231, 237, 243, 0.96);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 0;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .brand-mark {
+            width: 32px;
+            height: 32px;
+            border-radius: 9px;
+            background: linear-gradient(135deg, #111111, #323c47);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+            color: #f6f8fb;
+        }
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+        .brand-name {
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+        }
+        .brand-tagline {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: #7e8691;
+        }
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .main-nav a {
+            font-size: 13px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #5e646d;
+            position: relative;
+            padding-bottom: 4px;
+            transition: color 0.25s ease, transform 0.25s ease;
+        }
+        .main-nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: #111111;
+            transition: width 0.25s ease;
+        }
+        .main-nav a:hover {
+            color: #111111;
+            transform: translateY(-1px);
+        }
+        .main-nav a:hover::after {
+            width: 100%;
+        }
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .header-cta span {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #7e8691;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 22px;
+            border-radius: 24px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: 1px solid #111111;
+            background: #111111;
+            color: #f5f7fa;
+            transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .btn-outline {
+            background: transparent;
+            color: #111111;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+        }
+        .btn-outline:hover {
+            background: #111111;
+            color: #f5f7fa;
+        }
+        .hero {
+            background: linear-gradient(120deg, #f5f7fb 0%, #f5f7fb 50%, #dde3ea 50%, #cfd7e0 100%);
+            padding: 40px 0 72px;
+        }
+        .hero-inner {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+            gap: 32px;
+            align-items: center;
+        }
+        .hero-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: #8b92a0;
+            margin-bottom: 10px;
+        }
+        .hero-title {
+            font-size: 52px;
+            line-height: 1;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 18px;
+        }
+        .hero-subtitle {
+            font-size: 18px;
+            max-width: 460px;
+            color: #3a4049;
+            margin-bottom: 18px;
+        }
+        .hero-highlight {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #7a8391;
+            margin-bottom: 22px;
+        }
+        .hero-highlight span {
+            width: 22px;
+            height: 2px;
+            background: #111111;
+        }
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            font-size: 12px;
+            margin-top: 24px;
+            color: #6d7480;
+        }
+        .hero-meta-item strong {
+            display: block;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: #111111;
+            margin-bottom: 4px;
+        }
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 20px;
+        }
+        .hero-right {
+            position: relative;
+        }
+        .hero-card {
+            position: relative;
+            border-radius: 32px;
+            overflow: hidden;
+            background: radial-gradient(circle at 10% 20%, #111111 0%, #232933 40%, #05070a 100%);
+            min-height: 380px;
+            display: flex;
+            align-items: stretch;
+        }
+        .hero-photo {
+            flex: 1;
+            background-image: url("https://images.pexels.com/photos/3735641/pexels-photo-3735641.jpeg");
+            background-size: cover;
+            background-position: center;
+            filter: saturate(120%);
+        }
+        .hero-stats {
+            width: 120px;
+            background: rgba(5, 7, 10, 0.92);
+            color: #f5f5f5;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px 16px;
+        }
+        .hero-stat-block {
+            text-align: left;
+        }
+        .hero-stat-label {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #9ca3b0;
+            margin-bottom: 4px;
+        }
+        .hero-stat-value {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+        .hero-stat-note {
+            font-size: 11px;
+            color: #c8ced9;
+        }
+        .hero-nav-dots {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-items: flex-end;
+        }
+        .hero-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.16);
+        }
+        .hero-dot.active {
+            width: 26px;
+            background: #f5f5f5;
+        }
+        .hero-tag-card {
+            position: absolute;
+            left: -12px;
+            bottom: 18px;
+            background: rgba(245, 247, 252, 0.96);
+            padding: 10px 16px 12px;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(22, 27, 37, 0.45);
+        }
+        .hero-tag-card-title {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: #89919f;
+            margin-bottom: 4px;
+        }
+        .hero-tag-card-value {
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .section {
+            padding: 64px 0;
+        }
+        .section-header {
+            margin-bottom: 28px;
+        }
+        .section-kicker {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: #8a93a1;
+            margin-bottom: 4px;
+        }
+        .section-title {
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+        .section-intro {
+            margin-top: 10px;
+            max-width: 620px;
+            font-size: 15px;
+            color: #505865;
+        }
+        .section-muted {
+            font-size: 13px;
+            color: #7b8390;
+            margin-top: 4px;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+            gap: 40px;
+            align-items: flex-start;
+        }
+        .about-text p {
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #333842;
+        }
+        .about-notes {
+            background: #111111;
+            color: #f5f7fb;
+            border-radius: 22px;
+            padding: 20px 22px;
+        }
+        .about-note-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #a6adba;
+            margin-bottom: 10px;
+        }
+        .about-note-list {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+            font-size: 13px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+        }
+        .service-card {
+            background: #f5f7fb;
+            border-radius: 24px;
+            padding: 20px 20px 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 220px;
+            border: 1px solid rgba(10, 10, 20, 0.06);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(10, 16, 30, 0.18);
+            border-color: rgba(10, 10, 20, 0.16);
+        }
+        .service-tag {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #9aa2b0;
+            margin-bottom: 8px;
+        }
+        .service-title {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .service-text {
+            font-size: 14px;
+            color: #464f5c;
+            margin-bottom: 12px;
+        }
+        .service-meta {
+            font-size: 12px;
+            color: #7a8290;
+            margin-top: auto;
+        }
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.06);
+            font-size: 11px;
+        }
+        .pill-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: #111111;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+        }
+        .benefit-card {
+            background: #111111;
+            color: #f5f5f5;
+            border-radius: 22px;
+            padding: 22px 20px 24px;
+            position: relative;
+            overflow: hidden;
+        }
+        .benefit-badge {
+            position: absolute;
+            top: 14px;
+            right: 16px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: rgba(255, 255, 255, 0.48);
+        }
+        .benefit-title {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .benefit-text {
+            font-size: 14px;
+            color: #cfd5e3;
+        }
+        .benefit-footnote {
+            font-size: 12px;
+            margin-top: 12px;
+            color: #a6aec0;
+        }
+        .benefit-accent {
+            position: absolute;
+            bottom: -40px;
+            right: -20px;
+            width: 120px;
+            height: 120px;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 60%);
+        }
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+            align-items: stretch;
+            margin-top: 10px;
+        }
+        .process-step {
+            background: #f5f7fb;
+            border-radius: 24px;
+            padding: 18px 18px 22px;
+            border: 1px dashed rgba(20, 28, 40, 0.18);
+            position: relative;
+        }
+        .process-index {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #8e96a4;
+            margin-bottom: 6px;
+        }
+        .process-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .process-text {
+            font-size: 14px;
+            color: #434a56;
+        }
+        .process-arrow {
+            position: absolute;
+            right: -18px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, #161b22, transparent);
+            display: none;
+        }
+        .process-arrow::after {
+            content: "";
+            position: absolute;
+            right: -4px;
+            top: -3px;
+            border-width: 4px 0 4px 6px;
+            border-style: solid;
+            border-color: transparent transparent transparent #161b22;
+        }
+        .cta-section {
+            padding: 60px 0 72px;
+        }
+        .cta-inner {
+            background: #111111;
+            border-radius: 30px;
+            padding: 30px 28px;
+            color: #f5f7fb;
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+            gap: 28px;
+            align-items: center;
+        }
+        .cta-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .cta-text {
+            font-size: 15px;
+            color: #cfd5e3;
+            margin-bottom: 14px;
+        }
+        .cta-phrases {
+            display: grid;
+            gap: 6px;
+            font-size: 13px;
+            color: #aeb5c4;
+        }
+        .cta-phrases span::before {
+            content: "• ";
+            opacity: 0.7;
+        }
+        .cta-right-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #9ca3b0;
+            margin-bottom: 8px;
+        }
+        .cta-chip-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        .cta-chip {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: rgba(243, 244, 246, 0.07);
+            border: 1px solid rgba(249, 250, 251, 0.12);
+        }
+        .cta-note {
+            font-size: 12px;
+            color: #9da4b4;
+            margin-top: 12px;
+        }
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .btn-light {
+            background: #f5f5f5;
+            color: #111111;
+            border-color: #f5f5f5;
+        }
+        .btn-light:hover {
+            background: #ffffff;
+            box-shadow: 0 14px 32px rgba(15, 23, 42, 0.32);
+        }
+        .contact-section {
+            padding: 40px 0 60px;
+        }
+        .contact-card {
+            background: #f5f7fb;
+            border-radius: 24px;
+            padding: 24px 24px 26px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+            gap: 24px;
+            align-items: flex-start;
+        }
+        .contact-info-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: #8a93a1;
+            margin-bottom: 6px;
+        }
+        .contact-info h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .contact-list {
+            list-style: none;
+            font-size: 14px;
+            color: #39414e;
+        }
+        .contact-list li + li {
+            margin-top: 6px;
+        }
+        .contact-list span {
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #8b94a2;
+        }
+        .contact-note {
+            font-size: 13px;
+            color: #6f7785;
+            margin-top: 12px;
+        }
+        .contact-secondary-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: #7d8593;
+            margin-bottom: 12px;
+        }
+        .contact-secondary-text {
+            font-size: 14px;
+            color: #414955;
+            margin-bottom: 12px;
+        }
+        .footer {
+            padding: 18px 24px 28px;
+            text-align: center;
+            font-size: 12px;
+            color: #7b8391;
+        }
+        .footer span {
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            font-size: 10px;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(9, 9, 15, 0.66);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+            z-index: 100;
+        }
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .modal {
+            background: #f5f7fb;
+            border-radius: 26px;
+            padding: 24px 24px 22px;
+            max-width: 480px;
+            width: 100%;
+            box-shadow: 0 22px 60px rgba(15, 23, 42, 0.55);
+        }
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+        }
+        .modal-title {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .modal-subtitle {
+            font-size: 13px;
+            color: #5a6270;
+            margin-bottom: 14px;
+        }
+        .modal-close {
+            border: none;
+            background: transparent;
+            font-size: 20px;
+            cursor: pointer;
+            line-height: 1;
+            color: #6b7280;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+        .modal-close:hover {
+            transform: scale(1.15);
+            color: #111111;
+        }
+        .form-grid {
+            display: grid;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .form-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #7b8391;
+        }
+        .form-input,
+        .form-textarea,
+        .form-select {
+            border-radius: 14px;
+            border: 1px solid rgba(15, 23, 42, 0.16);
+            padding: 10px 11px;
+            font-size: 14px;
+            font-family: inherit;
+            background: #ffffff;
+            color: #111111;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+        .form-textarea {
+            min-height: 88px;
+            resize: vertical;
+        }
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            border-color: #111111;
+            box-shadow: 0 0 0 1px #111111;
+            background: #ffffff;
+        }
+        .form-hint {
+            font-size: 11px;
+            color: #8a93a3;
+        }
+        .form-row-inline {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+        .form-footer {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 6px;
+        }
+        .form-consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            font-size: 11px;
+            color: #6e7583;
+        }
+        .form-checkbox {
+            width: 14px;
+            height: 14px;
+        }
+        .modal-success {
+            text-align: left;
+        }
+        .modal-success-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .modal-success-text {
+            font-size: 14px;
+            color: #4b5563;
+            margin-bottom: 12px;
+        }
+        .modal-success-note {
+            font-size: 12px;
+            color: #6b7280;
+        }
+        @media (max-width: 1024px) {
+            .hero-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .hero-right {
+                order: -1;
+            }
+            .about-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .services-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .benefits-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .cta-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .contact-card {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .header-inner {
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+            .main-nav {
+                flex-wrap: wrap;
+                justify-content: flex-end;
+            }
+            .hero {
+                padding-top: 28px;
+            }
+            .hero-title {
+                font-size: 40px;
+            }
+            .hero-subtitle {
+                font-size: 16px;
+            }
+            .services-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .benefits-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .process-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .hero-card {
+                min-height: 320px;
+            }
+            .hero-stats {
+                width: 110px;
+            }
+        }
+        @media (min-width: 769px) {
+            .process-step:not(:last-child) .process-arrow {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrapper header-inner">
+            <div class="brand">
+                <div class="brand-mark">G</div>
+                <div class="brand-text">
+                    <div class="brand-name">GALA FASHION DESIGN</div>
+                    <div class="brand-tagline">Cut &amp; Sew Apparel Manufacturing</div>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="#acasa">Acasă</a>
+                <a href="#despre">Atelier</a>
+                <a href="#servicii">Servicii</a>
+                <a href="#avantaje">Parteneriat</a>
+                <a href="#proces">Proces</a>
+                <a href="#contacte">Contact</a>
+            </nav>
+            <div class="header-cta">
+                <span>Brief de colecție</span>
+                <button class="btn btn-outline" type="button" data-open-modal="contact">Scrie-ne</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="acasa">
+            <div class="wrapper hero-inner">
+                <div class="hero-left">
+                    <div class="hero-label">Atelier de producție din Rediu</div>
+                    <h1 class="hero-title">Manufacturăm colecții care poartă semnătura brandului tău</h1>
+                    <p class="hero-subtitle">
+                        GALA FASHION DESIGN SRL transformă schițe, fișiere tech pack și idei de moodboard în produse
+                        textile gata de livrare: hanorace, tricouri, pantaloni, rochii și seturi athleisure.
+                    </p>
+                    <div class="hero-highlight">
+                        <span></span>
+                        <div>De la prim prototip la serie pilot, totul într-un singur atelier</div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn" type="button" data-open-modal="contact">Planifică o discuție</button>
+                        <a href="#servicii" class="btn btn-outline">Vezi ce producem</a>
+                    </div>
+                    <div class="hero-meta">
+                        <div class="hero-meta-item">
+                            <strong>Tipuri de clienți</strong>
+                            branduri de streetwear, designeri independenți, retaileri cu etichetă proprie
+                        </div>
+                        <div class="hero-meta-item">
+                            <strong>Serii de producție</strong>
+                            prototipuri unicat, colecții capsulă, batch-uri de până la câteva mii de piese
+                        </div>
+                        <div class="hero-meta-item">
+                            <strong>Specializare</strong>
+                            cut &amp; sew din tricot și țesături cu accent pe finisaje curate și detalii funcționale
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-card">
+                        <div class="hero-photo"></div>
+                        <aside class="hero-stats">
+                            <div class="hero-stat-block">
+                                <div class="hero-stat-label">Lead time mediu</div>
+                                <div class="hero-stat-value">6–8 săpt.</div>
+                                <div class="hero-stat-note">de la aprobarea mostrei finale până la ieșirea din atelier</div>
+                            </div>
+                            <div class="hero-stat-block">
+                                <div class="hero-stat-label">Lot minim flexibil</div>
+                                <div class="hero-stat-value">50+ buc.</div>
+                                <div class="hero-stat-note">ideal pentru lansări pilot și colecții test de sezon</div>
+                            </div>
+                            <div class="hero-stat-block hero-nav-dots">
+                                <div class="hero-dot active"></div>
+                                <div class="hero-dot"></div>
+                                <div class="hero-dot"></div>
+                            </div>
+                        </aside>
+                        <div class="hero-tag-card">
+                            <div class="hero-tag-card-title">Focus pe detalii</div>
+                            <div class="hero-tag-card-value">
+                                cusături curate, etichete aplicate precis, gradare adaptată pieței europene
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="despre">
+            <div class="wrapper">
+                <header class="section-header">
+                    <div class="section-kicker">Cine stă în spatele etichetelor</div>
+                    <h2 class="section-title">Atelier tehnic pentru branduri care gândesc în colecții, nu în produse izolate</h2>
+                    <p class="section-intro">
+                        GALA FASHION DESIGN SRL este un atelier de producție cut &amp; sew care îmbină precizia industrială
+                        cu flexibilitatea unui studio de design. Lucrăm atât cu branduri la început de drum, cât și cu
+                        etichete deja listate în retail, pentru care livrăm colecții capsule, drop-uri sezoniere și linii
+                        permanente de bază.
+                    </p>
+                </header>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Pornim de la documentația tehnică pe care o primești de la designer sau o construim împreună
+                            – fișe de produs, tabele de măsuri, specificații de materiale și repere de construcție.
+                            Avem experiență cu hanorace cu structură complexă, piese cu panouri multiple și elemente
+                            funcționale precum buzunare ascunse sau fermoare de ventilație.
+                        </p>
+                        <p>
+                            Pentru fiecare model realizăm prototip dedicat, îl ajustăm împreună cu tine pe calapod sau pe
+                            probă reală și abia apoi intrăm în gradare și plan de tăiere. Folosim soft de tipar și
+                            optimizăm consumul de material astfel încât să menținem un raport corect între cost și
+                            calitatea percepută de clientul final.
+                        </p>
+                        <p>
+                            Suntem obișnuiți să lucrăm cu termene clare și lansări calendarizate. De aceea îți propunem
+                            din start un grafic de producție, cu milestone-uri: mostre, corecții, pre-producție și control
+                            final de calitate. Transparentizăm fiecare etapă, de la recepția materialelor până la
+                            ambalare.
+                        </p>
+                        <p>
+                            Atelierul nostru este poziționat în Rediu și lucrează exclusiv cu contracte B2B. Asta ne
+                            permite să dedicăm timp comunicării cu echipele de produs, să testăm noi linii de îmbinare,
+                            tipuri de rib și soluții de branding (etichete țesute, printuri, aplicații 3D).
+                        </p>
+                        <p>
+                            Indiferent dacă lansezi zece modele sau o singură piesă statement, abordăm proiectul cu aceeași
+                            rigoare – pentru că hainele pe care le livrăm vor vorbi în numele brandului tău în showroom,
+                            online și în social media.
+                        </p>
+                    </div>
+                    <aside class="about-notes">
+                        <div class="about-note-label">Ce considerăm esențial într-un proiect reușit</div>
+                        <ul class="about-note-list">
+                            <li>brief clar de colecție și o înțelegere comună a poziționării de preț și calitate</li>
+                            <li>alocarea timpului necesar pentru testarea mostrelor și ajustarea tiparelor</li>
+                            <li>trasabilitate pentru materiale, accesorii și etichete, astfel încât fiecare lot să fie repetabil</li>
+                            <li>comunicare directă între echipa ta de creație și coordonatorul nostru de producție</li>
+                            <li>respectarea termenelor de lansare stabilite împreună, cu buffer realist pentru surprize</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="servicii">
+            <div class="wrapper">
+                <header class="section-header">
+                    <div class="section-kicker">Ce facem concret în atelier</div>
+                    <h2 class="section-title">Servicii cut &amp; sew la nivel de colecție, nu doar pe produs</h2>
+                    <p class="section-intro">
+                        Fie că vii cu tech pack gata de producție sau doar cu un moodboard și câteva mostre de referință,
+                        avem un flux clar pentru a ajunge la o colecție coerentă, gata să intre în magazin sau în
+                        platforma ta online.
+                    </p>
+                    <p class="section-muted">
+                        Mai jos sunt cele trei zone principale în care colaborăm cu brandurile.
+                    </p>
+                </header>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div>
+                            <div class="service-tag">01 · Tipare și gradare</div>
+                            <h3 class="service-title">Construcție tehnică de tipare și tabele de măsuri</h3>
+                            <p class="service-text">
+                                De la hanorace oversized până la pantaloni drepți sau croieli cropped, construim tipare
+                                adaptate publicului tău țintă. Pornim de la măsurători reale și feedback din fitting,
+                                nu de la tabele generice. Gradăm inteligent pe mărimi XS–XXL astfel încât produsul să
+                                își păstreze proporțiile și pe extreme.
+                            </p>
+                            <p class="service-text">
+                                În paralel, optimizăm consumul de material și îți propunem variante alternative de
+                                construcție acolo unde putem reduce costuri fără a sacrifica confortul sau aspectul
+                                produsului final.
+                            </p>
+                        </div>
+                        <div class="service-meta">
+                            <div class="pill">
+                                <span class="pill-dot"></span>
+                                <span>Fișiere digitale pregătite de producție</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <div>
+                            <div class="service-tag">02 · Producție cut &amp; sew</div>
+                            <h3 class="service-title">Tăiere, coasere și finisare pentru colecții de brand</h3>
+                            <p class="service-text">
+                                Lucrăm cu tricotaje de greutate medie și grea, french terry, fleece și jersey, dar și cu
+                                țesături ușoare pentru rochii și cămăși. Fiecare model trece prin control intermediar:
+                                verificăm linii de coasere, potrivirea panourilor și elasticitatea la purtare.
+                            </p>
+                            <p class="service-text">
+                                Ne ocupăm de asamblarea completă: rib, benzi de întărire, garnituri, capse, nasturi și
+                                fermoare. La final, produsul iese din atelier etichetat, aburit și pregătit de
+                                fotografiere sau livrare în depozitul tău.
+                            </p>
+                        </div>
+                        <div class="service-meta">
+                            <div class="pill">
+                                <span class="pill-dot"></span>
+                                <span>Loturi pilot și producție recurentă</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <div>
+                            <div class="service-tag">03 · White-label &amp; sampling</div>
+                            <h3 class="service-title">Colecții capsulă pentru lansări rapide de brand</h3>
+                            <p class="service-text">
+                                Pentru brandurile care testează piața sau vor să își extindă rapid oferta, propunem
+                                modele white-label bazate pe tipare deja validate. Personalizăm culori, printuri,
+                                broderii și detalii de branding astfel încât linia să se integreze în identitatea ta
+                                vizuală.
+                            </p>
+                            <p class="service-text">
+                                Realizăm mostre pentru photoshooting, pentru prezentări către retaileri și pentru
+                                campanii de crowdfunding, astfel încât să poți valida interesul înainte de plasarea unui
+                                lot mai mare.
+                            </p>
+                        </div>
+                        <div class="service-meta">
+                            <div class="pill">
+                                <span class="pill-dot"></span>
+                                <span>Ideal pentru D2C și magazine online</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="avantaje">
+            <div class="wrapper">
+                <header class="section-header">
+                    <div class="section-kicker">De ce clienții revin cu următoarele colecții</div>
+                    <h2 class="section-title">Un atelier care gândește ca un partener de produs, nu doar ca un furnizor</h2>
+                    <p class="section-intro">
+                        Alegem proiectele în care putem livra valoare, nu doar metraj coasere. De aceea, atunci când
+                        lucrăm împreună, vei simți că ai alături o echipă extinsă de producție, preocupată de detalii și
+                        de impactul final al colecției tale.
+                    </p>
+                </header>
+                <div class="benefits-grid">
+                    <article class="benefit-card">
+                        <div class="benefit-badge">Calibrare pe brand</div>
+                        <h3 class="benefit-title">Traducem viziunea creativă în fișe tehnice clare</h3>
+                        <p class="benefit-text">
+                            Începem fiecare colaborare cu o sesiune de aliniere: poziționare de preț, public țintă,
+                            canale de vânzare, volum estimat și ritm de lansare. Din aceste informații derivăm
+                            recomandări pentru tip de material, complexitate de construcție și nivel de detaliu.
+                        </p>
+                        <p class="benefit-footnote">
+                            Rezultatul: produse coerente vizual, dar și fezabile din punct de vedere de producție și
+                            marjă.
+                        </p>
+                        <div class="benefit-accent"></div>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-badge">Transparență</div>
+                        <h3 class="benefit-title">Vizibilitate în timp real asupra stadiului de producție</h3>
+                        <p class="benefit-text">
+                            Îți comunicăm de la început calendarul de lucru și punctele cheie: probe, aprobări,
+                            comenzile de materiale și data la care primul lot iese din atelier. Pe parcurs, poți primi
+                            update-uri foto și video sau rapoarte scurte cu ceea ce s-a întâmplat în fiecare săptămână.
+                        </p>
+                        <p class="benefit-footnote">
+                            Astfel îți poți planifica lansările, campaniile de marketing și sesiuni de shooting fără
+                            surprize.
+                        </p>
+                        <div class="benefit-accent"></div>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-badge">Calitate controlată</div>
+                        <h3 class="benefit-title">Control de calitate în patru puncte, nu doar la final</h3>
+                        <p class="benefit-text">
+                            Verificăm materialul la intrarea în atelier, prototipul înainte de gradare, primul produs
+                            din serie și un eșantion constant din producție. Observăm din timp eventualele deviații și
+                            le corectăm înainte să devină loturi respinse.
+                        </p>
+                        <p class="benefit-footnote">
+                            Pentru proiectele recurente, păstrăm mostre de referință, astfel încât fiecare relansare să
+                            fie consistentă cu colecțiile anterioare.
+                        </p>
+                        <div class="benefit-accent"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="proces">
+            <div class="wrapper">
+                <header class="section-header">
+                    <div class="section-kicker">Cum curge o colaborare tipică</div>
+                    <h2 class="section-title">Proces în trei etape, cu decizii clare la fiecare pas</h2>
+                    <p class="section-intro">
+                        Ne-am construit fluxul astfel încât să știi mereu unde se află colecția ta: în faza de
+                        prototip, în ajustări sau deja pe linia de asamblare. Nu promitem „livrăm tot”, ci preferăm să
+                        clarificăm de la început ce putem face foarte bine.
+                    </p>
+                </header>
+                <div class="process-grid">
+                    <article class="process-step">
+                        <div class="process-index">Etapa 1 · Brief &amp; prototip</div>
+                        <h3 class="process-title">De la idee la primă piesă purtabilă</h3>
+                        <p class="process-text">
+                            Analizăm materialele propuse, modelele dorite și cantitățile. Îți cerem fișierele existente
+                            sau desenăm împreună modelele. Construcția de tipar și prima probă sunt validate pe
+                            manechin sau pe persoană reală, cu feedback direct din partea ta.
+                        </p>
+                        <div class="process-arrow"></div>
+                    </article>
+                    <article class="process-step">
+                        <div class="process-index">Etapa 2 · Gradare &amp; pre-producție</div>
+                        <h3 class="process-title">Pregătim linia pentru lotul agreat</h3>
+                        <p class="process-text">
+                            După aprobarea mostrei, gradăm pe mărimi și dezvoltăm planurile de tăiere. Setăm rețetele
+                            de coasere și standardele de finisaj: distanțe, tipuri de cusături, poziția exactă a
+                            etichetelor. Pregătim mostrele de producție și le aliniem cu așteptările tale.
+                        </p>
+                        <div class="process-arrow"></div>
+                    </article>
+                    <article class="process-step">
+                        <div class="process-index">Etapa 3 · Producție &amp; livrare</div>
+                        <h3 class="process-title">De la serie pilot la colecție pregătită de lansare</h3>
+                        <p class="process-text">
+                            Deschidem lotul, urmărim indicatorii de calitate și facem ajustări fine, dacă este necesar.
+                            La final, piesele sunt verificate, aburite și ambalate conform cerințelor tale – fie că
+                            merg direct în fulfilment, în magazin sau în studio pentru ședința foto.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="cta-section" id="formular">
+            <div class="wrapper">
+                <div class="cta-inner">
+                    <div>
+                        <h2 class="cta-title">Ai în minte o viitoare colecție? Hai să o desenăm împreună în calendar.</h2>
+                        <p class="cta-text">
+                            Spune-ne câteva detalii despre brand, despre tipul de produse pe care vrei să le lansezi și
+                            despre perioada în care ți-ai dori să fie gata. Îți răspundem cu întrebări concrete, nu cu
+                            un mesaj generic.
+                        </p>
+                        <div class="cta-phrases">
+                            <span>„Am deja moodboard și aș avea nevoie de suport tehnic pentru tipare.”</span>
+                            <span>„Caut atelier pentru o colecție capsulă de hanorace și pantaloni.”</span>
+                            <span>„Vreau să văd cât ar costa primul meu drop și ce termene sunt realiste.”</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="cta-right-label">Cum poți începe discuția</div>
+                        <div class="cta-chip-list">
+                            <div class="cta-chip">Trimite un scurt pitch de brand</div>
+                            <div class="cta-chip">Atașează link spre lookbook sau moodboard</div>
+                            <div class="cta-chip">Precizează intervalul de lansare</div>
+                            <div class="cta-chip">Indică un ordin de mărime pentru cantități</div>
+                        </div>
+                        <div class="cta-actions">
+                            <button class="btn btn-light" type="button" data-open-modal="contact">Deschide formularul</button>
+                            <a href="mailto:info@galafashiondesign.pro" class="btn btn-outline">Scrie direct pe e-mail</a>
+                        </div>
+                        <p class="cta-note">
+                            Formularul nu solicită număr de telefon. Comunicarea inițială are loc prin e-mail, urmând
+                            ca detaliile să fie stabilite în scris sau într-o întâlnire online agreată ulterior.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section" id="contacte">
+            <div class="wrapper">
+                <header class="section-header">
+                    <div class="section-kicker">Unde ne găsești</div>
+                    <h2 class="section-title">Contact &amp; coordonate GALA FASHION DESIGN SRL</h2>
+                </header>
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <div class="contact-info-label">Detalii companie</div>
+                        <h3>GALA FASHION DESIGN SRL</h3>
+                        <ul class="contact-list">
+                            <li>
+                                <span>Adresă atelier</span>
+                                COM. REDIU, SOS. VALEA REDIULUI NR.150, CONSTRUCTIA 1 TIP A.1A, 707405 Rediu
+                            </li>
+                            <li>
+                                <span>Adresă de e-mail</span>
+                                <a href="mailto:info@galafashiondesign.pro">info@galafashiondesign.pro</a>
+                            </li>
+                        </ul>
+                        <p class="contact-note">
+                            Îți răspundem, de regulă, în maxim două zile lucrătoare. În perioadele de lansări, timpul de
+                            răspuns poate fi ușor mai mare, dar revenim întotdeauna cu un update clar.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="contact-secondary-title">Cum folosim mesajul tău</div>
+                        <p class="contact-secondary-text">
+                            Folosim datele trimise prin formular sau prin e-mail exclusiv pentru a reveni cu informații
+                            legate de colecția sau proiectul tău. Nu înscriem adresa în liste de newsletter fără
+                            acordul explicit și nu trimitem comunicări de marketing generice.
+                        </p>
+                        <p class="contact-secondary-text">
+                            Dacă dorești ștergerea discuției și a fișierelor transmise, ne poți scrie oricând la adresa
+                            de mai sus, menționând subiectul „Ștergere date proiect”.
+                        </p>
+                        <button class="btn btn-outline" type="button" data-open-modal="contact">
+                            Trimite un mesaj din formular
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <span>Atelier independent</span>
+        GALA FASHION DESIGN SRL · Cut &amp; Sew Apparel Manufacturing · Rediu, România
+    </footer>
+    <div class="modal-overlay" id="contact-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Spune-ne câteva detalii despre proiect</h3>
+                <button class="modal-close" type="button" data-close-modal>&times;</button>
+            </div>
+            <p class="modal-subtitle">
+                Cu cât mesajul este mai concret, cu atât putem răspunde mai repede cu un plan de lucru și o estimare
+                aproximativă.
+            </p>
+            <form id="contactForm">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="brandName" class="form-label">Nume brand</label>
+                        <input id="brandName" name="brandName" type="text" class="form-input" placeholder="Ex.: GALA Studio, Urban Layer etc." required>
+                        <div class="form-hint">Poate fi și numele proiectului, dacă brandul este încă în lucru.</div>
+                    </div>
+                    <div class="form-row-inline">
+                        <div class="form-field">
+                            <label for="contactPerson" class="form-label">Persoană de contact</label>
+                            <input id="contactPerson" name="contactPerson" type="text" class="form-input" placeholder="Numele tău" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email" class="form-label">Adresă de e-mail</label>
+                            <input id="email" name="email" type="email" class="form-input" placeholder="nume@brand.ro" required>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="projectType" class="form-label">Tip de proiect</label>
+                        <select id="projectType" name="projectType" class="form-select" required>
+                            <option value="">Selectează</option>
+                            <option value="capsule">Colecție capsulă / drop limitat</option>
+                            <option value="line">Linie de bază recurentă (basic line)</option>
+                            <option value="sampling">Sampling / prototipuri pentru prezentare</option>
+                            <option value="other">Alt tip de proiect textil</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="message" class="form-label">Descriere pe scurt</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Ex.: „Ne dorim o colecție de hanorace și pantaloni pentru toamnă, 3 modele × 4 culori, seria minimă.”" required></textarea>
+                        <div class="form-hint">
+                            Poți menționa intervalul de lansare dorit, tipurile de produse, publicul țintă și o
+                            estimare de cantități.
+                        </div>
+                    </div>
+                </div>
+                <div class="form-footer">
+                    <label class="form-consent">
+                        <input type="checkbox" class="form-checkbox" required>
+                        <span>
+                            Sunt de acord ca datele completate să fie folosite pentru a primi un răspuns legat de
+                            proiectul descris mai sus. Știu că pot cere oricând ștergerea lor.
+                        </span>
+                    </label>
+                    <button class="btn" type="submit">Trimite mesajul</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal modal-success">
+            <div class="modal-header">
+                <h3 class="modal-success-title">Mesaj trimis către atelier</h3>
+                <button class="modal-close" type="button" data-close-modal>&times;</button>
+            </div>
+            <p class="modal-success-text">
+                Îți mulțumim pentru detalii. Echipa GALA FASHION DESIGN va analiza cerințele și îți va răspunde pe
+                e-mail cu întrebări suplimentare sau cu propunerea unui calendar orientativ de lucru.
+            </p>
+            <p class="modal-success-note">
+                Dacă nu primești niciun răspuns în 2–3 zile lucrătoare, verifică și folderul de spam sau scrie direct
+                la <a href="mailto:info@galafashiondesign.pro">info@galafashiondesign.pro</a>.
+            </p>
+            <div style="margin-top:16px;">
+                <button class="btn btn-light" type="button" data-close-modal>Închide fereastra</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var openButtons = document.querySelectorAll("[data-open-modal='contact']");
+            var contactModal = document.getElementById("contact-modal");
+            var successModal = document.getElementById("success-modal");
+            var closeButtons = document.querySelectorAll("[data-close-modal]");
+            var contactForm = document.getElementById("contactForm");
+            function openModal(modal) {
+                if (!modal) return;
+                modal.classList.add("active");
+            }
+            function closeModal(modal) {
+                if (!modal) return;
+                modal.classList.remove("active");
+            }
+            openButtons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    openModal(contactModal);
+                });
+            });
+            closeButtons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    closeModal(contactModal);
+                    closeModal(successModal);
+                });
+            });
+            [contactModal, successModal].forEach(function (overlay) {
+                overlay.addEventListener("click", function (event) {
+                    if (event.target === overlay) {
+                        closeModal(overlay);
+                    }
+                });
+            });
+            if (contactForm) {
+                contactForm.addEventListener("submit", function (event) {
+                    event.preventDefault();
+                    contactForm.reset();
+                    closeModal(contactModal);
+                    openModal(successModal);
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
